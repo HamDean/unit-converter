@@ -10,22 +10,26 @@
     <div class="container">
       <div class="head">
         <h2>Metric/Imperial Unit Conversion</h2>
-        <input type="text" />
-        <button>Convert</button>
+        <input id="input-amount" type="text" />
+        <button id="convert">Convert</button>
       </div>
 
       <div class="body">
         <div>
           <h3>Length (Meter/Feet)</h3>
-          <p><span>20</span> meters = 65.616 feet | 20 feet = 6.096 meters</p>
+          <p id="meter-sec">1 meter = 3.281 feet | 1 feet = 0.3048 meters</p>
         </div>
         <div>
           <h3>Volume (Liters/Gallons)</h3>
-          <p><span>20</span> liters = 5.284 gallons | 20 gallons = 75.708 liters</p>
+          <p id="volume-sec">
+            1 liter = 5.284 gallons | 1 gallon = 0.1893 liters
+          </p>
         </div>
         <div>
           <h3>Mass (Kilograms/Pounds)</h3>
-          <p><span>20</span> kilos = 44.092 pounds | 20 pounds = 9.072 kilos</p>
+          <p id="mass-sec">
+            1 kilo = 2.204 pounds | 1 pound = 0.454 kilos
+          </p>
         </div>
       </div>
     </div>
